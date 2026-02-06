@@ -9,7 +9,7 @@
     "dev": "nodemon backend/index.js",
     "migrate": "knex --knexfile knexfile.js migrate:latest",
     "seed": "knex --knexfile knexfile.js seed:run",
-    "test": "cross-env NODE_ENV=test jest --runInBand"
+    "test": "NODE_ENV=test jest --runInBand"
   },
   "dependencies": {
     "bcrypt": "^5.1.0",
@@ -21,7 +21,6 @@
     "serve": "^14.2.0"
   },
   "devDependencies": {
-    "cross-env": "^7.0.3",
     "jest": "^29.6.1",
     "nodemon": "^3.0.1",
     "supertest": "^6.4.3"
