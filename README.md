@@ -29,3 +29,9 @@ Verification checklist
 - [ ] Docker image builds and container runs the backend
 
 If you want additional production features (DB, auth, secrets management, infra manifests), tell me which and I’ll add them next.
+## CA Practice Automation System
+
+The web app includes a dedicated **Automation Blueprint** screen that outlines the target architecture and phased rollout for building a CA Practice Automation System.
+
+- Frontend route: `/automation-blueprint`
+- Highlights: core automation modules, expected outcomes, and execution milestones

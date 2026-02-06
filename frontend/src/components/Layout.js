@@ -9,7 +9,8 @@ import {
   UserCog,
   Menu,
   X,
-  Building2
+  Building2,
+  Rocket
 } from 'lucide-react';
 
 export const Layout = () => {
@@ -23,7 +24,8 @@ export const Layout = () => {
     { path: '/documents', icon: FileText, label: 'Documents' },
     { path: '/invoices', icon: Receipt, label: 'Invoices' },
     { path: '/staff', icon: UserCog, label: 'Staff' },
-    { path: '/ca-workflow', icon: Building2, label: 'CA Workflow' }
+    { path: '/ca-workflow', icon: Building2, label: 'CA Workflow' },
+    { path: '/automation-blueprint', icon: Rocket, label: 'Automation Blueprint' }
   ];
 
   const isActive = (path) => {

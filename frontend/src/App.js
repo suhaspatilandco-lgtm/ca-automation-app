@@ -9,6 +9,7 @@ import Documents from '@/pages/Documents';
 import Invoices from '@/pages/Invoices';
 import Staff from '@/pages/Staff';
 import CAWorkflow from '@/pages/CAWorkflow';
+import AutomationBlueprint from '@/pages/AutomationBlueprint';
 import { Toaster } from 'sonner';
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
             <Route path="invoices" element={<Invoices />} />
             <Route path="staff" element={<Staff />} />
             <Route path="ca-workflow" element={<CAWorkflow />} />
+            <Route path="automation-blueprint" element={<AutomationBlueprint />} />
           </Route>
         </Routes>
       </BrowserRouter>
